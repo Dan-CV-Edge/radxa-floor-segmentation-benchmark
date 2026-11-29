@@ -7,7 +7,8 @@
 | Floor 256 | 9,87 | 117,2 | 20 | 7,25 | 0,734 |
 | Floor 512 | 4,86 | 216,7 | 96 | 7,26 | 1,494 |
 | Floor 224 → 256 | 9,90 | 154,2 | 28 | 7,31 | 0,738 |
-![Uploading image.png…]()
+
+![Сравнение четырёх режимов сегментации пола на Radxa: FPS, задержка, стабильность маски, энергопотребление и IoU](docs/floor-segmentation-benchmark.png)
 
 - [Методика и выводы](docs/experiment-2026-11-29.txt)
 - [Результаты замеров](results/energy/comparison.json)
