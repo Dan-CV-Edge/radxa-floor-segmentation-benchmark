@@ -1,0 +1,12 @@
+{
+  "input": "/home/radxa/vkr/pipelines/segmentation/results/motion15_signal_20261129/input.npz",
+  "input_sha256": "3f8e78a92d0c0ae5952e62120ae1137385cd46ae695611930d2a81e3a037930a",
+  "frames_per_pass": 149,
+  "repeats": 2,
+  "cooldown_seconds": 30,
+  "preview": false,
+  "measured_sections": [
+    "idle",
+    "frame_loop"
+  ]
+}

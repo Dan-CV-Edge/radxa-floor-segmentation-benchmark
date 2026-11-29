@@ -1,0 +1,274 @@
+{
+  "224": {
+    "frames": 596,
+    "fps": 10.722001493490612,
+    "per_run_fps": [
+      10.731222759310702,
+      10.71279606160497
+    ],
+    "frame_ms_median": 88.67347250000535,
+    "frame_ms_p95": 110.14186649999402,
+    "segmentation_ms_median": 50.826252000021555,
+    "segmentation_ms_p95": 61.88361500001349,
+    "empty": 68,
+    "floor_dropouts": 92,
+    "detections": 204,
+    "localized": 196,
+    "fallback_attempts": 0,
+    "temperature_start_c": [
+      {
+        "cpul_idle_zone": 40.424,
+        "cpul_thermal_zone": 40.548,
+        "skin_zone": 32.109,
+        "npu_thermal_zone": 36.828,
+        "cpub_idle_zone": 40.548,
+        "cpub_thermal_zone": 40.424,
+        "ddr_thermal_zone": 38.44,
+        "gpu_thermal_zone": 38.874
+      },
+      {
+        "cpul_idle_zone": 45.57,
+        "cpul_thermal_zone": 46.066,
+        "skin_zone": 33.213,
+        "npu_thermal_zone": 41.044,
+        "cpub_idle_zone": 46.066,
+        "cpub_thermal_zone": 45.57,
+        "ddr_thermal_zone": 43.4,
+        "gpu_thermal_zone": 42.842
+      }
+    ],
+    "temperature_end_c": [
+      {
+        "cpul_idle_zone": 51.708,
+        "cpul_thermal_zone": 55.366,
+        "skin_zone": 35.073,
+        "npu_thermal_zone": 45.756,
+        "cpub_idle_zone": 55.366,
+        "cpub_thermal_zone": 51.708,
+        "ddr_thermal_zone": 46.128,
+        "gpu_thermal_zone": 47.43
+      },
+      {
+        "cpul_idle_zone": 56.854,
+        "cpul_thermal_zone": 56.358,
+        "skin_zone": 35.271,
+        "npu_thermal_zone": 46.562,
+        "cpub_idle_zone": 56.358,
+        "cpub_thermal_zone": 56.854,
+        "ddr_thermal_zone": 47.864,
+        "gpu_thermal_zone": 52.638
+      }
+    ],
+    "cpu_percent_one_core": 304.4684759370403,
+    "floor_iou_vs_512": 0.8276051604245195,
+    "floor_mean_iou_on_512_positive_frames": 0.8757928226059657,
+    "energy_j_per_frame": 0.6527611074935497,
+    "mean_w": 6.998905569438426,
+    "max_meter_gap_s": 1.0,
+    "incremental_j_per_frame": 0.26587233521692766
+  },
+  "256": {
+    "frames": 596,
+    "fps": 9.8665310214216,
+    "per_run_fps": [
+      9.889191690075714,
+      9.843973967285796
+    ],
+    "frame_ms_median": 95.46669100001282,
+    "frame_ms_p95": 117.24960074994328,
+    "segmentation_ms_median": 62.25519950000091,
+    "segmentation_ms_p95": 69.92795324999435,
+    "empty": 20,
+    "floor_dropouts": 32,
+    "detections": 204,
+    "localized": 196,
+    "fallback_attempts": 0,
+    "temperature_start_c": [
+      {
+        "cpul_idle_zone": 41.85,
+        "cpul_thermal_zone": 42.222,
+        "skin_zone": 32.444,
+        "npu_thermal_zone": 38.75,
+        "cpub_idle_zone": 42.222,
+        "cpub_thermal_zone": 41.85,
+        "ddr_thermal_zone": 39.06,
+        "gpu_thermal_zone": 39.99
+      },
+      {
+        "cpul_idle_zone": 45.756,
+        "cpul_thermal_zone": 49.538,
+        "skin_zone": 33.907,
+        "npu_thermal_zone": 42.718,
+        "cpub_idle_zone": 49.538,
+        "cpub_thermal_zone": 45.756,
+        "ddr_thermal_zone": 42.966,
+        "gpu_thermal_zone": 44.206
+      }
+    ],
+    "temperature_end_c": [
+      {
+        "cpul_idle_zone": 54.188,
+        "cpul_thermal_zone": 58.156,
+        "skin_zone": 35.631,
+        "npu_thermal_zone": 46.066,
+        "cpub_idle_zone": 58.156,
+        "cpub_thermal_zone": 54.188,
+        "ddr_thermal_zone": 49.848,
+        "gpu_thermal_zone": 48.732
+      },
+      {
+        "cpul_idle_zone": 57.226,
+        "cpul_thermal_zone": 58.776,
+        "skin_zone": 35.755,
+        "npu_thermal_zone": 48.05,
+        "cpub_idle_zone": 58.776,
+        "cpub_thermal_zone": 57.226,
+        "ddr_thermal_zone": 52.638,
+        "gpu_thermal_zone": 53.258
+      }
+    ],
+    "cpu_percent_one_core": 313.6102707592216,
+    "floor_iou_vs_512": 0.8034715775912532,
+    "floor_mean_iou_on_512_positive_frames": 0.9249256679881945,
+    "energy_j_per_frame": 0.7343343601884504,
+    "mean_w": 7.245332744895129,
+    "max_meter_gap_s": 1.0,
+    "incremental_j_per_frame": 0.313759148234571
+  },
+  "512": {
+    "frames": 596,
+    "fps": 4.861336592181343,
+    "per_run_fps": [
+      4.84548901394944,
+      4.877288172227524
+    ],
+    "frame_ms_median": 200.98883699998282,
+    "frame_ms_p95": 216.74630125001215,
+    "segmentation_ms_median": 167.10583799999768,
+    "segmentation_ms_p95": 172.32274199999154,
+    "empty": 96,
+    "floor_dropouts": 128,
+    "detections": 204,
+    "localized": 196,
+    "fallback_attempts": 0,
+    "temperature_start_c": [
+      {
+        "cpul_idle_zone": 45.136,
+        "cpul_thermal_zone": 45.57,
+        "skin_zone": 33.114,
+        "npu_thermal_zone": 40.92,
+        "cpub_idle_zone": 45.57,
+        "cpub_thermal_zone": 45.136,
+        "ddr_thermal_zone": 40.114,
+        "gpu_thermal_zone": 44.02
+      },
+      {
+        "cpul_idle_zone": 46.128,
+        "cpul_thermal_zone": 50.84,
+        "skin_zone": 34.168,
+        "npu_thermal_zone": 43.09,
+        "cpub_idle_zone": 50.84,
+        "cpub_thermal_zone": 46.128,
+        "ddr_thermal_zone": 41.478,
+        "gpu_thermal_zone": 44.578
+      }
+    ],
+    "temperature_end_c": [
+      {
+        "cpul_idle_zone": 58.838,
+        "cpul_thermal_zone": 61.38,
+        "skin_zone": 36.276,
+        "npu_thermal_zone": 47.492,
+        "cpub_idle_zone": 61.38,
+        "cpub_thermal_zone": 58.838,
+        "ddr_thermal_zone": 54.374,
+        "gpu_thermal_zone": 52.576
+      },
+      {
+        "cpul_idle_zone": 59.582,
+        "cpul_thermal_zone": 61.256,
+        "skin_zone": 36.251,
+        "npu_thermal_zone": 47.802,
+        "cpub_idle_zone": 61.256,
+        "cpub_thermal_zone": 59.582,
+        "ddr_thermal_zone": 50.778,
+        "gpu_thermal_zone": 55.676
+      }
+    ],
+    "cpu_percent_one_core": 275.6243532201542,
+    "floor_iou_vs_512": 1.0,
+    "floor_mean_iou_on_512_positive_frames": 1.0,
+    "energy_j_per_frame": 1.4943063222802224,
+    "mean_w": 7.264326004428772,
+    "max_meter_gap_s": 1.0,
+    "incremental_j_per_frame": 0.6372986019279402
+  },
+  "fallback": {
+    "frames": 596,
+    "fps": 9.897226280499542,
+    "per_run_fps": [
+      9.773496144910702,
+      10.024129373119267
+    ],
+    "frame_ms_median": 91.49507149999181,
+    "frame_ms_p95": 154.21304374999067,
+    "segmentation_ms_median": 52.242260499980375,
+    "segmentation_ms_p95": 100.87679149998507,
+    "empty": 28,
+    "floor_dropouts": 32,
+    "detections": 204,
+    "localized": 196,
+    "fallback_attempts": 92,
+    "temperature_start_c": [
+      {
+        "cpul_idle_zone": 44.702,
+        "cpul_thermal_zone": 43.4,
+        "skin_zone": 32.68,
+        "npu_thermal_zone": 41.354,
+        "cpub_idle_zone": 43.4,
+        "cpub_thermal_zone": 44.702,
+        "ddr_thermal_zone": 41.416,
+        "gpu_thermal_zone": 42.346
+      },
+      {
+        "cpul_idle_zone": 44.578,
+        "cpul_thermal_zone": 45.88,
+        "skin_zone": 33.176,
+        "npu_thermal_zone": 42.036,
+        "cpub_idle_zone": 45.88,
+        "cpub_thermal_zone": 44.578,
+        "ddr_thermal_zone": 41.54,
+        "gpu_thermal_zone": 42.16
+      }
+    ],
+    "temperature_end_c": [
+      {
+        "cpul_idle_zone": 57.784,
+        "cpul_thermal_zone": 59.21,
+        "skin_zone": 35.842,
+        "npu_thermal_zone": 49.414,
+        "cpub_idle_zone": 59.21,
+        "cpub_thermal_zone": 57.784,
+        "ddr_thermal_zone": 51.336,
+        "gpu_thermal_zone": 53.01
+      },
+      {
+        "cpul_idle_zone": 56.11,
+        "cpul_thermal_zone": 56.792,
+        "skin_zone": 35.358,
+        "npu_thermal_zone": 46.934,
+        "cpub_idle_zone": 56.792,
+        "cpub_thermal_zone": 56.11,
+        "ddr_thermal_zone": 49.972,
+        "gpu_thermal_zone": 52.018
+      }
+    ],
+    "cpu_percent_one_core": 305.70984601609354,
+    "floor_iou_vs_512": 0.7871908930648815,
+    "floor_mean_iou_on_512_positive_frames": 0.8987247353167543,
+    "energy_j_per_frame": 0.7383297033035761,
+    "mean_w": 7.307416143209583,
+    "max_meter_gap_s": 1.0,
+    "incremental_j_per_frame": 0.31713294040686196
+  }
+}
