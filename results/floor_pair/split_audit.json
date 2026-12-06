@@ -1,0 +1,25 @@
+{
+  "counts": {
+    "train": 3200,
+    "validation": 400,
+    "test": 1998
+  },
+  "identical_files": [
+    {
+      "split": "test",
+      "id": "ADE_val_00000045",
+      "same_as": {
+        "split": "train",
+        "id": "ADE_train_00000399"
+      }
+    },
+    {
+      "split": "test",
+      "id": "ADE_val_00000048",
+      "same_as": {
+        "split": "train",
+        "id": "ADE_train_00001936"
+      }
+    }
+  ]
+}

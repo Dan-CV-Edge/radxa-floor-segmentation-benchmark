@@ -1,0 +1,7 @@
+variant,frames,iou,precision,recall,zone_false_floor,bytes,quantized_convs,qlinear_conv,operators
+rgb_fp32,400,0.673743973801013,0.8437414339766455,0.7697956136110882,0.033155056516818694,12869747,0,False,Conv GlobalAveragePool Mul ReorderInput ReorderOutput Resize Upsample
+rgb_int16,400,0.6737180104501719,0.8437233757907902,0.7697767508026518,0.03315053338829262,6741879,66,False,Add Conv DequantizeLinear GlobalAveragePool HardSigmoid Mul QuantizeLinear Relu Resize Sigmoid
+rgb_uint8,400,0.5951003265626189,0.8126292548420737,0.6897429549375366,0.03615408738736754,3730891,66,True,Add DequantizeLinear GlobalAveragePool HardSigmoid Mul QLinearAdd QLinearConv QLinearGlobalAveragePool QuantizeLinear Relu Resize Sigmoid Transpose
+gray3_fp32,400,0.6665796039460008,0.834372212410381,0.7682320439817817,0.03888763027921207,12869747,0,False,Conv GlobalAveragePool Mul ReorderInput ReorderOutput Resize Upsample
+gray3_int16,400,0.6664452183391403,0.8343251874602593,0.7680934023397742,0.038899364192344923,6741879,66,False,Add Conv DequantizeLinear GlobalAveragePool HardSigmoid Mul QuantizeLinear Relu Resize Sigmoid
+gray3_uint8,400,0.5818854364446991,0.830786347565434,0.6601215865193796,0.03575388884169103,3730896,66,True,Add DequantizeLinear GlobalAveragePool HardSigmoid Mul QLinearAdd QLinearConv QLinearGlobalAveragePool QuantizeLinear Relu Resize Sigmoid Transpose

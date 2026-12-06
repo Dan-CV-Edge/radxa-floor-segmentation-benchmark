@@ -1,0 +1,184 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "architecture": "AMD64",
+  "onnxruntime": "1.32.0",
+  "provider": "CPUExecutionProvider",
+  "threads": 2,
+  "warmup_frames_per_run": 20,
+  "repeats": 3,
+  "passes_per_run": 1,
+  "frames_per_pass": 149,
+  "source": "decoded left image of stereo MJPEG, unrectified",
+  "input_sha256": "3f8e78a92d0c0ae5952e62120ae1137385cd46ae695611930d2a81e3a037930a",
+  "model_sha256": {
+    "rgb_fp32": "c93cd4cc375e8955c50ed5318962432c16d94ddff6a827198e41bca3326cdd76",
+    "gray3_int8": "b55468804a874db39346638ca64d007c0312cb485c53b72e67cf2279eec5dc65",
+    "gray3_fp32": "79c9e10b8cfa6bfc80d826e047779d897c50fd59cc37bd711b121af6bdb55a5e",
+    "rgb_int8": "b4ef1bf13e070988746fae79d05f59413f6e57b813113b58937e7efcce7cb902"
+  },
+  "target_fps": null,
+  "energy_source": null,
+  "cooldown_s": 0,
+  "operators": {
+    "rgb_fp32": [
+      [
+        "CPUExecutionProvider",
+        "Conv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "GlobalAveragePool"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Mul"
+      ],
+      [
+        "CPUExecutionProvider",
+        "ReorderInput"
+      ],
+      [
+        "CPUExecutionProvider",
+        "ReorderOutput"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Resize"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Upsample"
+      ]
+    ],
+    "gray3_int8": [
+      [
+        "CPUExecutionProvider",
+        "Add"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Conv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "DequantizeLinear"
+      ],
+      [
+        "CPUExecutionProvider",
+        "GlobalAveragePool"
+      ],
+      [
+        "CPUExecutionProvider",
+        "HardSigmoid"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Mul"
+      ],
+      [
+        "CPUExecutionProvider",
+        "QLinearConv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "QuantizeLinear"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Relu"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Resize"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Sigmoid"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Transpose"
+      ]
+    ],
+    "gray3_fp32": [
+      [
+        "CPUExecutionProvider",
+        "Conv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "GlobalAveragePool"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Mul"
+      ],
+      [
+        "CPUExecutionProvider",
+        "ReorderInput"
+      ],
+      [
+        "CPUExecutionProvider",
+        "ReorderOutput"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Resize"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Upsample"
+      ]
+    ],
+    "rgb_int8": [
+      [
+        "CPUExecutionProvider",
+        "Add"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Conv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "DequantizeLinear"
+      ],
+      [
+        "CPUExecutionProvider",
+        "GlobalAveragePool"
+      ],
+      [
+        "CPUExecutionProvider",
+        "HardSigmoid"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Mul"
+      ],
+      [
+        "CPUExecutionProvider",
+        "QLinearConv"
+      ],
+      [
+        "CPUExecutionProvider",
+        "QuantizeLinear"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Relu"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Resize"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Sigmoid"
+      ],
+      [
+        "CPUExecutionProvider",
+        "Transpose"
+      ]
+    ]
+  }
+}

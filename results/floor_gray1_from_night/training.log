@@ -1,0 +1,4 @@
+gray1 {'epoch': 0, 'train_loss': None, 'iou': np.float64(0.6637937977813027), 'precision': np.float64(0.8330687700827624), 'recall': np.float64(0.7656318058388252), 'zone_false_floor': np.float64(0.0390694731564777), 'train_seconds': 0, 'epoch_seconds': 4.436}
+gray1 {'epoch': 1, 'train_loss': 0.014986352920532226, 'iou': np.float64(0.6586768604911977), 'precision': np.float64(0.8363805310642376), 'recall': np.float64(0.7561053016280962), 'zone_false_floor': np.float64(0.037673071941080286), 'train_seconds': 75.309, 'epoch_seconds': 77.221}
+gray1 {'epoch': 2, 'train_loss': 0.014478374719619751, 'iou': np.float64(0.6547108503274188), 'precision': np.float64(0.8384260065470192), 'recall': np.float64(0.7492428547288668), 'zone_false_floor': np.float64(0.036886309787892806), 'train_seconds': 64.513, 'epoch_seconds': 66.369}
+gray1: stopping at epoch 2 after 2 epochs without improving validation floor IoU (best 0.6638)

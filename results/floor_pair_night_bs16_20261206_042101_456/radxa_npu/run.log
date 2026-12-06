@@ -1,0 +1,12 @@
+Running rgb_int16 on 1998 frames
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+{'variant': 'rgb_int16', 'frames': 1998, 'iou': np.float64(0.67425908112667), 'precision': np.float64(0.8272991846469728), 'recall': np.float64(0.7847095411932655), 'zone_false_floor': np.float64(0.03781849501540447), 'npu_median_ms': np.float64(14.30523500032723), 'npu_p95_ms': np.float64(15.344771800842135), 'frame_median_ms': np.float64(27.252680500168935), 'frame_p95_ms': np.float64(30.547919650871336), 'fps': np.float64(36.55074478166398)}
+Running rgb_uint8 on 1998 frames
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+{'variant': 'rgb_uint8', 'frames': 1998, 'iou': np.float64(0.6235328958115843), 'precision': np.float64(0.8240001687385241), 'recall': np.float64(0.7193351183972363), 'zone_false_floor': np.float64(0.036125215674091465), 'npu_median_ms': np.float64(4.78910499997437), 'npu_p95_ms': np.float64(5.577768999524414), 'frame_median_ms': np.float64(16.73432200004754), 'frame_p95_ms': np.float64(20.30021790005776), 'fps': np.float64(59.52172602050507)}
+Running gray3_int16 on 1998 frames
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+{'variant': 'gray3_int16', 'frames': 1998, 'iou': np.float64(0.6495226830889665), 'precision': np.float64(0.7997256578820505), 'recall': np.float64(0.7756969153248107), 'zone_false_floor': np.float64(0.0453599724713194), 'npu_median_ms': np.float64(14.312596499919891), 'npu_p95_ms': np.float64(15.341863800399006), 'frame_median_ms': np.float64(27.528662499207712), 'frame_p95_ms': np.float64(31.00775269958831), 'fps': np.float64(36.15194728389391)}
+Running gray3_uint8 on 1998 frames
+VIPLite driver software version 2.0.3.2-AW-2024-08-30
+{'variant': 'gray3_uint8', 'frames': 1998, 'iou': np.float64(0.6289789481678006), 'precision': np.float64(0.790823022614183), 'recall': np.float64(0.754504633137581), 'zone_false_floor': np.float64(0.04556236596552431), 'npu_median_ms': np.float64(4.72915449924767), 'npu_p95_ms': np.float64(5.5311693493276834), 'frame_median_ms': np.float64(17.11104849982803), 'frame_p95_ms': np.float64(20.994412098571047), 'fps': np.float64(58.102071068719646)}

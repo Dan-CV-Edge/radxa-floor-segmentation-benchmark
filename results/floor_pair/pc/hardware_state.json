@@ -1,0 +1,158 @@
+[
+  {
+    "label": "1_rgb_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "1_gray3_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "1_gray3_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "1_rgb_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "2_gray3_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "2_gray3_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "2_rgb_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "2_rgb_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "3_gray3_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "3_rgb_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "3_rgb_fp32",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  },
+  {
+    "label": "3_gray3_int8",
+    "before": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    },
+    "after": {
+      "board": null,
+      "temperatures_millidegrees_c": {},
+      "cpufreq": {}
+    }
+  }
+]
