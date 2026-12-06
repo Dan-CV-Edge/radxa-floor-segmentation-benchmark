@@ -1,0 +1,76 @@
+{
+  "frames_per_run": 256,
+  "warmup_per_run": 20,
+  "decoding_included": false,
+  "threshold": 0.5,
+  "int16_order": [
+    [
+      "A",
+      "B",
+      "C"
+    ],
+    [
+      "A",
+      "C",
+      "B"
+    ],
+    [
+      "B",
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "C",
+      "A"
+    ],
+    [
+      "C",
+      "A",
+      "B"
+    ],
+    [
+      "C",
+      "B",
+      "A"
+    ]
+  ],
+  "uint8_order": [
+    [
+      "C",
+      "B",
+      "A"
+    ],
+    [
+      "C",
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C",
+      "A"
+    ],
+    [
+      "B",
+      "A",
+      "C"
+    ],
+    [
+      "A",
+      "C",
+      "B"
+    ],
+    [
+      "A",
+      "B",
+      "C"
+    ]
+  ],
+  "model_sha256": {
+    "gray1_int16": "39ea50a9428d5b03dc97dfbe474cdb5dd841d9640e604feed0782719dfc1ec04",
+    "gray1_uint8": "cbb0dcf130ccf9f627055de2668ea0195789dc359df68976e04cb216ac2d4a99",
+    "gray3_int16": "640b7509866c07347d20a420ebd2c51f19e434e50f78551e0d2b36e727f79fc5",
+    "gray3_uint8": "08b1caa0887e566a8b263901b130f2221bdf306826d2c285b06ec93ec49996f9"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "before": {
+    "temperature_millidegrees": {
+      "thermal_zone2_cpul_idle_zone": 45508,
+      "thermal_zone0_cpul_thermal_zone": 45384,
+      "thermal_zone7_skin_zone": 33076,
+      "thermal_zone5_npu_thermal_zone": 44020,
+      "thermal_zone3_cpub_idle_zone": 45384,
+      "thermal_zone1_cpub_thermal_zone": 45508,
+      "thermal_zone6_ddr_thermal_zone": 43772,
+      "thermal_zone4_gpu_thermal_zone": 45880
+    },
+    "cpu_freq_khz": {
+      "policy6": 2002000,
+      "policy0": 416000
+    },
+    "cpu_governor": {
+      "policy6": "ondemand",
+      "policy0": "ondemand"
+    },
+    "load_average": [
+      3.88,
+      3.27,
+      1.91
+    ]
+  },
+  "after": {
+    "temperature_millidegrees": {
+      "thermal_zone2_cpul_idle_zone": 45322,
+      "thermal_zone0_cpul_thermal_zone": 47802,
+      "thermal_zone7_skin_zone": 33560,
+      "thermal_zone5_npu_thermal_zone": 43028,
+      "thermal_zone3_cpub_idle_zone": 47802,
+      "thermal_zone1_cpub_thermal_zone": 45322,
+      "thermal_zone6_ddr_thermal_zone": 44826,
+      "thermal_zone4_gpu_thermal_zone": 45508
+    },
+    "cpu_freq_khz": {
+      "policy6": 2002000,
+      "policy0": 416000
+    },
+    "cpu_governor": {
+      "policy6": "ondemand",
+      "policy0": "ondemand"
+    },
+    "load_average": [
+      3.81,
+      3.26,
+      1.92
+    ]
+  }
+}

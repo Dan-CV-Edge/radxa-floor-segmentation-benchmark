@@ -23,12 +23,16 @@ STAGES = ("color_ms", "resize_ms", "normalize_ms", "quantize_ms", "upload_ms", "
 METRICS = (*STAGES, "prepare_ms", "transfer_ms", "postprocess_ms", "frame_ms")
 
 
-def profile_frame(runner, rgb, color, call, npu, transfer):
+def profile_frame(runner, rgb, color, call, npu, transfer, preparation=None):
     start = perf_counter_ns()
-    image = convert_input(rgb, color)
-    converted = perf_counter_ns()
-    image = image.resize((WIDTH, HEIGHT), Image.Resampling.BILINEAR)
-    resized = perf_counter_ns()
+    if preparation is None:
+        image = convert_input(rgb, color)
+        converted = perf_counter_ns()
+        image = image.resize((WIDTH, HEIGHT), Image.Resampling.BILINEAR)
+        resized = perf_counter_ns()
+        preparation_times = {"color_ms": (converted - start) / 1e6, "resize_ms": (resized - converted) / 1e6}
+    else:
+        image, resized, preparation_times = preparation(rgb, start)
     tensor = normalize_input(image, color)
     normalized = perf_counter_ns()
     quantized = runner.quantize(tensor)
@@ -42,8 +46,8 @@ def profile_frame(runner, rgb, color, call, npu, transfer):
     finished = perf_counter_ns()
     upload, download = transfer
     dispatch = (received - prepared) / 1e6
-    return dict(color_ms=(converted - start) / 1e6, resize_ms=(resized - converted) / 1e6,
-                normalize_ms=(normalized - resized) / 1e6, quantize_ms=(prepared - normalized) / 1e6,
+    return dict(**preparation_times, normalize_ms=(normalized - resized) / 1e6,
+                quantize_ms=(prepared - normalized) / 1e6,
                 upload_ms=upload, npu_ms=npu.value, download_ms=download,
                 dequantize_ms=(dequantized - received) / 1e6, restore_ms=(finished - dequantized) / 1e6,
                 other_ms=dispatch - upload - npu.value - download, prepare_ms=(prepared - start) / 1e6,

@@ -55,7 +55,9 @@ class Runner:
         return (self.output.astype(np.float32) - self.output_zero) * self.output_scale
 
     def run(self, tensor):
-        quantized = self.quantize(tensor)
+        return self.run_quantized(self.quantize(tensor))
+
+    def run_quantized(self, quantized):
         elapsed = ct.c_double()
         if self.api.floor_npu_run(self.handle, quantized.ctypes.data, quantized.nbytes,
                                   self.output.ctypes.data, ct.byref(elapsed)):
