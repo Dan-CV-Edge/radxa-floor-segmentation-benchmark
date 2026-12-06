@@ -2,6 +2,8 @@
 
 На Radxa Cubie A7A сравнили RGB, Gray×3 и Gray×1 в INT16 и UINT8 с основной Floor 256 на CPU. Gray×1 уменьшила вход в три раза. При близком к Gray×3 IoU задержка сегментации снизилась с 27,45 до 21,53 мс в INT16 и с 16,83 до 10,90 мс в UINT8. [Эксперименты на NPU](docs/floor-npu-report.md) · [Сводка и покадровые замеры Gray×1](results/floor_gray1_from_night/radxa_npu)
 
+В 24 повторных запусках отдельные таймеры показали, что на подготовку входа приходится 92–98% выигрыша Gray×1. [Отчёт, график и покадровые замеры](results/floor_gray_profile)
+
 Парный эксперимент RGB и Gray×3 с FP32 и INT8 описан в [отчёте по ручной разметке ADE20K](docs/floor-pair-report.md). [Команды воспроизведения](docs/floor-pair-reproduction.md)
 
 ## Исходный эксперимент Floor 224 / 256 / 512

@@ -108,15 +108,24 @@ def read_pair(root, row):
     return rgb, raw
 
 
-def preprocess(rgb, color):
+def convert_input(rgb, color):
     if color == "gray1":
-        gray = rgb.convert("L").resize((WIDTH, HEIGHT), Image.Resampling.BILINEAR)
-        array = np.asarray(gray, dtype=np.float32) / 255.0
-        return np.ascontiguousarray(((array - MEAN[1]) / STD[1])[None])
+        return rgb.convert("L")
     if color == "gray3":
-        rgb = rgb.convert("L").convert("RGB")
-    array = np.asarray(rgb.resize((WIDTH, HEIGHT), Image.Resampling.BILINEAR), dtype=np.float32)
-    return np.ascontiguousarray(((array / 255.0 - MEAN) / STD).transpose(2, 0, 1))
+        return rgb.convert("L").convert("RGB")
+    return rgb
+
+
+def normalize_input(image, color):
+    array = np.asarray(image, dtype=np.float32) / 255.0
+    if color == "gray1":
+        return np.ascontiguousarray(((array - MEAN[1]) / STD[1])[None])
+    return np.ascontiguousarray(((array - MEAN) / STD).transpose(2, 0, 1))
+
+
+def preprocess(rgb, color):
+    image = convert_input(rgb, color).resize((WIDTH, HEIGHT), Image.Resampling.BILINEAR)
+    return normalize_input(image, color)
 
 
 def restore(logits, size):

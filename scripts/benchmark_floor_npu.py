@@ -47,15 +47,20 @@ class Runner:
     def close(self):
         self.api.floor_npu_close(self.handle)
 
+    def quantize(self, tensor):
+        return np.clip(np.rint(tensor / self.input_scale) + self.input_zero,
+                       *self.input_range).astype(self.input_dtype)
+
+    def dequantize(self):
+        return (self.output.astype(np.float32) - self.output_zero) * self.output_scale
+
     def run(self, tensor):
-        quantized = np.clip(np.rint(tensor / self.input_scale) + self.input_zero,
-                            *self.input_range).astype(self.input_dtype)
+        quantized = self.quantize(tensor)
         elapsed = ct.c_double()
         if self.api.floor_npu_run(self.handle, quantized.ctypes.data, quantized.nbytes,
                                   self.output.ctypes.data, ct.byref(elapsed)):
             raise RuntimeError(self.error())
-        logits = (self.output.astype(np.float32) - self.output_zero) * self.output_scale
-        return logits, elapsed.value
+        return self.dequantize(), elapsed.value
 
 
 def evaluate(root, rows, variant, warmup):

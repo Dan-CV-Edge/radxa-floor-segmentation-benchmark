@@ -108,7 +108,8 @@ int floor_npu_metadata(Runner *runner, int port, float *scale, int *zero) {
     return 8;
 }
 
-int floor_npu_run(Runner *runner, const void *input, size_t supplied_bytes, void *output, double *npu_ms) {
+static int run_network(Runner *runner, const void *input, size_t supplied_bytes, void *output,
+                       double *npu_ms, double *transfer_ms) {
     size_t input_bytes = runner->params[0].sizes[2] * 224 * 384;
     size_t output_bytes = 2 * 224 * 384;
     if (runner->params[0].data_format == VIP_BUFFER_FORMAT_INT16) input_bytes *= sizeof(int16_t);
@@ -117,6 +118,7 @@ int floor_npu_run(Runner *runner, const void *input, size_t supplied_bytes, void
         strcpy(error, "Input byte count differs from the model tensor");
         return -1;
     }
+    double upload_start = transfer_ms ? milliseconds() : 0;
     void *mapped = vip_map_buffer(runner->buffer[0]);
     if (!mapped) {
         strcpy(error, "Input buffer map failed");
@@ -127,7 +129,8 @@ int floor_npu_run(Runner *runner, const void *input, size_t supplied_bytes, void
     CHECK(vip_flush_buffer(runner->buffer[0], VIP_BUFFER_OPER_TYPE_FLUSH));
     double start = milliseconds();
     CHECK(vip_run_network(runner->network));
-    *npu_ms = milliseconds() - start;
+    double end = milliseconds();
+    *npu_ms = end - start;
     CHECK(vip_flush_buffer(runner->buffer[1], VIP_BUFFER_OPER_TYPE_INVALIDATE));
     mapped = vip_map_buffer(runner->buffer[1]);
     if (!mapped) {
@@ -136,7 +139,20 @@ int floor_npu_run(Runner *runner, const void *input, size_t supplied_bytes, void
     }
     memcpy(output, mapped, output_bytes);
     vip_unmap_buffer(runner->buffer[1]);
+    if (transfer_ms) {
+        transfer_ms[0] = start - upload_start;
+        transfer_ms[1] = milliseconds() - end;
+    }
     return 0;
 failed:
     return -1;
+}
+
+int floor_npu_run(Runner *runner, const void *input, size_t supplied_bytes, void *output, double *npu_ms) {
+    return run_network(runner, input, supplied_bytes, output, npu_ms, NULL);
+}
+
+int floor_npu_run_profiled(Runner *runner, const void *input, size_t supplied_bytes, void *output,
+                           double *npu_ms, double *transfer_ms) {
+    return run_network(runner, input, supplied_bytes, output, npu_ms, transfer_ms);
 }
